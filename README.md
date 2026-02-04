@@ -44,28 +44,6 @@ speed_project/
    ```
    Open http://localhost:5000
 
-## 🌐 Deploy to Vercel
-
-1. **Install Vercel CLI**:
-   ```bash
-   npm i -g vercel
-   ```
-
-2. **Login to Vercel**:
-   ```bash
-   vercel login
-   ```
-
-3. **Deploy**:
-   ```bash
-   vercel
-   ```
-
-4. **For production**:
-   ```bash
-   vercel --prod
-   ```
-
 ## 📱 PWA Features
 
 - ✅ Installable on mobile/desktop
@@ -85,3 +63,4 @@ python generate_icons.py
 ## ⚠️ Important
 
 Make sure `jio_speed_model.pkl` is in the project root before deploying. The model should accept a DataFrame with columns `['signal_strength', 'is_download']`.
+
