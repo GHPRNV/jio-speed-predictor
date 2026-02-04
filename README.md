@@ -51,16 +51,6 @@ speed_project/
 - ✅ Responsive design
 - ✅ App-like experience
 
-## 🎨 Generate Icons
-
-To generate all icon sizes from the SVG:
-
-```bash
-pip install Pillow cairosvg
-python generate_icons.py
-```
-
-## ⚠️ Important
-
 Make sure `jio_speed_model.pkl` is in the project root before deploying. The model should accept a DataFrame with columns `['signal_strength', 'is_download']`.
+
 
