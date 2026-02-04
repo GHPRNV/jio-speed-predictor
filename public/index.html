@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-Powered JIO 4G Speed Predictor for Karnataka">
+    <meta name="theme-color" content="#667eea">
+    
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icons/icon.svg">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="JIO Speed">
+    
+    <title>JIO Speed Predictor</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📶 JIO 4G Speed Predictor</h1>
+            <p class="subtitle">AI-Powered Internet Speed Estimator for Karnataka</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2>Configure Signal</h2>
+                
+                <div class="input-group">
+                    <label for="signal">Signal Strength (dBm)</label>
+                    <input type="range" id="signal" min="-115" max="-50" value="-85">
+                    <div class="signal-display">
+                        <span id="signal-value">-85 dBm</span>
+                        <span id="signal-quality">Moderate</span>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Activity Type</label>
+                    <div class="radio-group">
+                        <label class="radio-option selected">
+                            <input type="radio" name="type" value="1" checked>
+                            <span>📥 Download</span>
+                            <small>Streaming/Browsing</small>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="type" value="0">
+                            <span>📤 Upload</span>
+                            <small>Sending Files/Zoom</small>
+                        </label>
+                    </div>
+                </div>
+
+                <button id="predict-btn" class="btn-primary">
+                    Predict Speed 🚀
+                </button>
+            </div>
+
+            <div id="result" class="card result-card hidden">
+                <h2>Prediction Result</h2>
+                <div class="speed-display">
+                    <span id="speed-value">0.00</span>
+                    <span class="unit">Mbps</span>
+                </div>
+                <p id="quality-message" class="quality-message"></p>
+                <p id="raw-speed" class="raw-speed"></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built with ❤️ for Karnataka</p>
+        </footer>
+    </div>
+
+    <!-- Install Prompt -->
+    <div id="install-prompt" class="install-prompt hidden">
+        <p>📲 Install this app for offline access!</p>
+        <button id="install-btn">Install</button>
+        <button id="dismiss-btn">Later</button>
+    </div>
+
+    <script src="/app.js"></script>
+</body>
+</html>
