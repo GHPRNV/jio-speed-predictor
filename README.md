@@ -51,6 +51,5 @@ speed_project/
 - ✅ Responsive design
 - ✅ App-like experience
 
-Make sure `jio_speed_model.pkl` is in the project root before deploying. The model should accept a DataFrame with columns `['signal_strength', 'is_download']`.
 
 
